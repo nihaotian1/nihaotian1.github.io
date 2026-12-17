@@ -48,13 +48,17 @@ profiles:
 
 interests:
   - Multimodal Learning
-  - Deep Generative Models
+  - Large Multimodal Models
 
 education:
   - area: BSc Computer Science
     institution: Beihang University
     date_start: 2022-09-01
     date_end: 2026-07-01
+  - area: MRes AI and Machine Learning
+    institution: Imperial College London
+    date_start: 2026-09-28
+    date_end: 2027-09-27
     
 # # Skills
 # # Add your own SVG icons to `assets/media/icons/`
@@ -124,6 +128,6 @@ education:
 
 ## About Me
 
-I studied Computer Science at [Beihang University (BUAA)](https://www.buaa.edu.cn/) from 2022 to 2026 and recently graduated with a bachelor’s degree. I will pursue an MRes in AI and Machine Learning at [Imperial College London](https://www.imperial.ac.uk/study/courses/postgraduate-taught/artificial-intelligence-machine-learning/) from 2026 to 2027 and am currently seeking PhD opportunities. During my junior year, I joined [GeWu-lab](https://gewu-lab.github.io/) as a research assistant under the supervision of Professor Di Hu.
-
+I studied Computer Science at [Beihang University (BUAA)](https://www.buaa.edu.cn/) from 2022 to 2026 and recently graduated with a bachelor’s degree. I am currently pursuing an MRes in AI and Machine Learning at [Imperial College London](https://www.imperial.ac.uk/study/courses/postgraduate-taught/artificial-intelligence-machine-learning/) (2026–2027) and am actively seeking PhD opportunities.
+During my junior year, I joined [GeWu-lab](https://gewu-lab.github.io/) as a research assistant under the supervision of Professor Di Hu. During my postgraduate studies, I joined [MVP-Lab](https://www.mvp-lab.ai/about/) as a research intern, supervised by Changrui Chen and Professor Jiankang Deng.
 <!-- I'm an undergraduate student studying Computer Science at [Beihang University (BUAA)](https://www.buaa.edu.cn/), expected to graduate in 2026. I'm currently seeking PhD opportunities. In my junior year of university, I'm honored to join [GeWu-lab](https://gewu-lab.github.io/) as a research assistant, supervised by Professor Di Hu.  -->

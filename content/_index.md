@@ -66,6 +66,10 @@ sections:
       title: 'News'
       subtitle: ''
       text: |-
+        [2026-12-17] Two papers accepted by ICLR 2027! Thanks to all co-authors! 🎉🎉🎉
+
+        [2026-09-30] Our work [Gestalt](https://arxiv.org/abs/2610.00576) has been released on arXiv.
+
         [2026-03-13] Our work MIBench has been released on arXiv.
 
         [2026-03-03] A paper accepted by CVPR 2026! Thanks to all co-authors! 🎉🎉🎉
