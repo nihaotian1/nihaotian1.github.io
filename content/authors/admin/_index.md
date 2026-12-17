@@ -128,6 +128,6 @@ education:
 
 ## About Me
 
-I studied Computer Science at [Beihang University (BUAA)](https://www.buaa.edu.cn/) from 2022 to 2026 and recently graduated with a bachelor’s degree. I am currently pursuing an MRes in AI and Machine Learning at [Imperial College London](https://www.imperial.ac.uk/study/courses/postgraduate-taught/artificial-intelligence-machine-learning/) (2026–2027) and am actively seeking PhD opportunities.
-During my junior year, I joined [GeWu-lab](https://gewu-lab.github.io/) as a research assistant under the supervision of Professor Di Hu. During my postgraduate studies, I joined [MVP-Lab](https://www.mvp-lab.ai/about/) as a research intern, supervised by Changrui Chen and Professor Jiankang Deng.
+I studied Computer Science at [Beihang University (BUAA)](https://www.buaa.edu.cn/) (2022-2026). I am currently pursuing an MRes in AI and Machine Learning at [Imperial College London](https://www.imperial.ac.uk/study/courses/postgraduate-taught/artificial-intelligence-machine-learning/) (2026–2027) and am actively seeking PhD opportunities.
+During my junior year, I joined [GeWu-lab](https://gewu-lab.github.io/) as a research assistant under the supervision of Professor Di Hu and Yake Wei. During my postgraduate studies, I joined [MVP-Lab](https://www.mvp-lab.ai/about/) as a research intern, supervised by Changrui Chen and Professor Jiankang Deng.
 <!-- I'm an undergraduate student studying Computer Science at [Beihang University (BUAA)](https://www.buaa.edu.cn/), expected to graduate in 2026. I'm currently seeking PhD opportunities. In my junior year of university, I'm honored to join [GeWu-lab](https://gewu-lab.github.io/) as a research assistant, supervised by Professor Di Hu.  -->
