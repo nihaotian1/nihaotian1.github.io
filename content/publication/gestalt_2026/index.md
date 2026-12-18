@@ -1,11 +1,11 @@
 ---
 title: 'Gestalt: Large Multimodal Interplay Model'
 authors:
-  - Zequn Yang
-  - Yu Miao
-  - admin
-  - Ziheng Chen
-  - Chengxiang Huang
+  - Zequn Yang*
+  - Yu Miao*
+  - admin*
+  - Ziheng Chen*
+  - Chengxiang Huang*
   - Dongzhan Zhou
   - Kai Chen
   - Qi Zhang
